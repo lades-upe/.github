@@ -14,6 +14,10 @@ Promover o protagonismo estudantil por meio do desenvolvimento prático e colabo
 ## 📂 Repositórios em Destaque
 * `.github` — Padrões de documentação técnica, RFCs, templates de issues e governança da liga.
 
+## 📜 Governança
+* [Contrato de Operação dos Grupos](https://github.com/lades-upe/.github/blob/main/governance/operacao-dos-grupos.md) — acordo de operação, entregas e governança dos grupos.
+* [Template de README](https://github.com/lades-upe/.github/blob/main/governance/readme-template.md) — modelo de documentação para os repositórios dos grupos.
+
 ## 👥 Gestão e Orientação
 * **Docente Orientador:** Prof. Emanoel Francisco Sposito Barreiros
 * **Presidência:**
